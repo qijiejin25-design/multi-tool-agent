@@ -1,5 +1,10 @@
 # 多工具智能助手 Multi-Tool Agent
 
+[![CI](https://github.com/qijiejin25-design/multi-tool-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/qijiejin25-design/multi-tool-agent/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![OpenAI](https://img.shields.io/badge/Function%20Calling-OpenAI%2FDeepSeek-green)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red)
+
 一个基于 **Function / Tool Calling** 的多工具智能助手，演示标准的 **Agent Loop** 模式：用户提问 → LLM 自主选择工具 → 执行工具 → 把结果回喂给 LLM → 综合生成回答。支持多轮对话与多步工具调用。
 
 提供 Streamlit Web UI 与 CLI 两种方式运行。
