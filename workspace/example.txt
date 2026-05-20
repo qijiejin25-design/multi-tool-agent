@@ -1,0 +1,2 @@
+这是 file_read 工具的示例文件。
+你可以在 workspace/ 目录下放任何文件，让 Agent 通过 file_read 工具读取它们。
